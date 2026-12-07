@@ -78,7 +78,7 @@
   <img class="logo-img" src="img/logo-caju.png" alt="Cajú">
   <div class="sub">Semijoias VERI by Veridiana Quirino</div>
   <div class="mes" id="mes"></div>
-  <p class="aviso">Peças únicas: só uma de cada! Gostou? Toque em <b>Quero essa</b> e fale com a gente no WhatsApp. Fotos ilustrativas.<br>Banho de Ródio ou Ouro. Prata 925.</p>
+  <p class="aviso"><b>Peças novas chegando!</b><br>Peças únicas: só uma de cada! Gostou? Toque em <b>Quero essa</b> e fale com a gente no WhatsApp. Fotos ilustrativas.<br>Banho de Ródio ou Ouro. Prata 925.</p>
 </header>
 <nav id="filtros"></nav>
 <main id="lista"></main>
@@ -90,7 +90,7 @@
 
 <script>
 /* ===== Coleção do mês: edite aqui ===== */
-const MES = "Coleção de Novembro";
+const MES = "Coleção de Dezembro";
 const WHATS = "5515996782804";
 const TIPOS = [
   {id:"brincos",  nome:"Brincos",   cor:"#C65081"},
@@ -100,50 +100,8 @@ const TIPOS = [
   {id:"kids",     nome:"Veri Kids", cor:"#E2B548"},
 ];
 const PECAS = [
-  {cod:"BR6363", item:"6221275", tipo:"brincos", nome:"Brinco orgânico texturizado dourado", preco:139.00, foto:"img/B01.jpg", vendida:false},
-  {cod:"BR6143", item:"6135449", tipo:"brincos", nome:"Brinco orgânico oval | prateado", preco:99.00, foto:"img/BR6143.jpg", vendida:false},
   {cod:"BR3095", item:"5806614", tipo:"brincos", nome:"Brinco ponto de luz | dourado", preco:49.00, foto:"img/B03.jpg", vendida:false},
-  {cod:"BR5868", item:"5704489", tipo:"brincos", nome:"Ear cuff zircônia colorida | dourado", preco:169.00, foto:"img/B04.jpg", vendida:false, obs:"Vendido em par."},
-  {cod:"BR5780", item:"5580541", tipo:"brincos", nome:"Brinco ponto de luz coração pequeno | dourado", preco:69.00, foto:"img/B05.jpg", vendida:true},
-  {cod:"BR5276", item:"4847842", tipo:"brincos", nome:"Argola efeito orgânico | prateado", preco:99.00, foto:"img/B06.jpg", vendida:true},
-  {cod:"BR6497", item:"6372350", tipo:"brincos", nome:"Duo brincos coração cravejado | dourado", preco:74.00, foto:"img/B07.jpg", fotos:["img/B07.jpg","img/BR6497-2.jpg"], vendida:false, obs:"Kit com 2 pares. O piercing de pressão da foto é o BR5450, vendido separadamente."},
-  {cod:"BR5450", item:"4873967", tipo:"brincos", nome:"Piercing de pressão três linhas com zircônia | dourado", preco:49.00, foto:"img/BR5450.jpg", vendida:false, obs:"Peça unitária (1 piercing). Não precisa de furo. Os brincos de coração da foto são o BR6497, vendido separadamente."},
-  {cod:"BR3153", item:"5773209", tipo:"brincos", nome:"Trio corações | dourado", preco:69.00, foto:"img/BR3153-2.jpg", fotos:["img/BR3153-2.jpg","img/B08.jpg"], vendida:false, obs:"Kit com 3 pares."},
-  {cod:"BR6176", item:"5935445", tipo:"brincos", nome:"Argola micro zircônia | prateado", preco:169.00, foto:"img/B09.jpg", vendida:false},
-  {cod:"BR3550", item:"6086890", tipo:"brincos", nome:"Mini argola olho grego | prateado", preco:47.00, foto:"img/B10.jpg", vendida:true},
-  {cod:"BR4991", item:"6369954", tipo:"brincos", nome:"Brinco coração assimétrico | dourado", preco:89.00, foto:"img/B11.jpg", vendida:false, obs:"Acompanha só o brinco de coração. O ear cuff não está incluso."},
-  {cod:"BR103", item:"6067881", tipo:"brincos", nome:"Brinco mini pérola | dourado", preco:17.00, foto:"img/B12.jpg", vendida:true, obs:"Peça bem pequena e delicada."},
-  {cod:"BR3028", item:"6241653", tipo:"brincos", nome:"Mini argola pingente pérola | dourado", preco:49.00, foto:"img/B13.jpg", vendida:true},
-  {cod:"BR5788", item:"5569209", tipo:"brincos", nome:"Brinco espiral cravejado | prateado", preco:119.00, foto:"img/B14.jpg", vendida:false},
-  {cod:"BR5200", item:"6206858", tipo:"kids", nome:"Brinco lacinho azul | dourado", preco:59.00, foto:"img/B15.jpg", vendida:false, obs:"Linha infantil. A pulseira da foto não está inclusa."},
-  {cod:"BR5794", item:"6217981", tipo:"kids", nome:"Brinco mini coração | dourado", preco:27.00, foto:"img/BR5794.jpg", vendida:false, obs:"Linha infantil. Peça bem pequena e delicada."},
-  {cod:"BR6471", item:"6199705", tipo:"brincos", nome:"Ear cuff cravejado zircônia | dourado", preco:139.00, foto:"img/B16.jpg", vendida:true, obs:"Acompanha só o brinco cravejado (o da parte de baixo da orelha). O ear cuff liso de três linhas não está incluso."},
-  {cod:"BR6501", item:"6351096", tipo:"brincos", nome:"Brinco flor esmaltada branca com pérola | dourado", preco:99.00, foto:"img/BR6501.jpg", vendida:false},
-  {cod:"BR6356", item:"6216757", tipo:"brincos", nome:"Brinco argola pingente coração | dourado", preco:89.00, foto:"img/BR6356.jpg", vendida:false},
-  {cod:"BR5848", item:"5917963", tipo:"brincos", nome:"Argola formato coração 0,7 cm | dourado", preco:59.00, foto:"img/BR5848.jpg", vendida:false},
-  {cod:"BR3982", item:"5878709", tipo:"brincos", nome:"Brinco curvado linhas lisas | prateado", preco:89.00, foto:"img/BR3982.jpg", vendida:false},
-  {cod:"BR5247", item:"4384125", tipo:"brincos", nome:"Brinco redondo zircônia sky fusion | prateado", preco:84.00, foto:"img/BR5247.jpg", fotos:["img/BR5247.jpg","img/conjunto-skyfusion.jpg"], vendida:false, obs:"Combina com o colar CL1592 (sky fusion). Juntos: R$ 183,00."},
-  {cod:"BR5919", item:"5955205", tipo:"brincos", nome:"Trio de argolas com zircônia | prateado", preco:139.00, foto:"img/BR5919.jpg", vendida:false, obs:"Kit com 3 pares."},
-  {cod:"CL69", item:"6378001", tipo:"colares", nome:"Colar ponto de luz coração | dourado", preco:89.00, foto:"img/C01.jpg", vendida:false, obs:"Acompanha só o colar com pingente de coração. O colar de corações no fio transparente não está incluso."},
-  {cod:"CL1058", item:"6209181", tipo:"colares", nome:"Colar ponto de luz | fio de nylon", preco:59.00, foto:"img/C02.jpg", vendida:true},
-  {cod:"CL1305", item:"6368417", tipo:"colares", nome:"Colar coração vazado | dourado", preco:119.00, foto:"img/C03.jpg", fotos:["img/C03.jpg","img/CL1305-2.jpg"], vendida:false, obs:"Acompanha só o colar com coração vazado. O colar de trevo da foto é o CL2078, vendido separadamente. A choker de corações não está inclusa."},
-  {cod:"CL2078", item:"6371097", tipo:"colares", nome:"Colar trevo entorno cravejado | dourado", preco:99.00, foto:"img/CL2078.jpg", vendida:false, obs:"Acompanha só o colar de trevo. O colar de coração da foto é o CL1305, vendido separadamente."},
-  {cod:"CL1968", item:"5811159", tipo:"colares", nome:"Colar pérolas com medalha cravejada zircônia | dourado", preco:119.00, foto:"img/C04.jpg", vendida:false, obs:"Acompanha só o colar de pérolas com medalha. O aro dourado e o anel não estão inclusos."},
-  {cod:"CL683", item:"6001032", tipo:"colares", nome:"Colar gravatinha ponto de luz | prateado", preco:119.00, foto:"img/C05.jpg", vendida:true},
-  {cod:"CL2000", item:"6372608", tipo:"colares", nome:"Colar zircônia colorida | dourado", preco:129.00, foto:"img/C06.jpg", vendida:false},
-  {cod:"CL1955", item:"5789680", tipo:"colares", nome:"Colar fita dupla | dourado", preco:259.00, foto:"img/CL1955-2.jpg", fotos:["img/CL1955-2.jpg","img/C07.jpg"], vendida:false},
-  {cod:"CL2077", item:"6164520", tipo:"colares", nome:"Colar zircônia champanhe | dourado", preco:99.00, foto:"img/C08.jpg", vendida:true},
-  {cod:"CL2019", item:"6336267", tipo:"colares", nome:"Corrente de prata 925 | 45cm", preco:142.00, foto:"img/C09.jpg", vendida:false},
-  {cod:"CL2092", item:"6253347", tipo:"colares", nome:"Colar ponto de luz zircônia | prateado", preco:99.00, foto:"img/C10.jpg", vendida:true, obs:"Acompanha só o colar com pingente ponto de luz. As duas chokers de zircônia não estão inclusas."},
-  {cod:"CL1485", item:"5780640", tipo:"colares", nome:"Colar trançado cordão baiano | prateado", preco:239.00, foto:"img/C11.jpg", vendida:false},
-  {cod:"CL1592", item:"4395409", tipo:"colares", nome:"Colar redondo zircônia sky fusion, corrente cartier | prateado", preco:99.00, foto:"img/CL1592.jpg", fotos:["img/CL1592.jpg","img/conjunto-skyfusion.jpg"], vendida:false, obs:"Combina com o brinco BR5247 (sky fusion). Juntos: R$ 183,00."},
-  {cod:"PL1664", item:"6373514", tipo:"pulseiras", nome:"Pulseira colorida | dourado", preco:59.00, foto:"img/P01.jpg", vendida:false},
-  {cod:"PL1088", item:"5590573", tipo:"pulseiras", nome:"Pulseira snake grossa | prateada", preco:169.00, foto:"img/P02.jpg", vendida:false, obs:"Acompanha só a pulseira snake (a mais larga). A pulseira de elos não está inclusa."},
-  {cod:"PL1135", item:"5999329", tipo:"pulseiras", nome:"Pulseira cordão baiano fina | prateada", preco:119.00, foto:"img/P03.jpg", vendida:false},
-  {cod:"PL1490", item:"6336804", tipo:"pulseiras", nome:"Pulseira mini esferas | Prata 925", preco:99.00, foto:"img/P04.jpg", vendida:false},
-  {cod:"PL920", item:"5758723", tipo:"pulseiras", nome:"Pulseira riviera fina zircônia | prateada", preco:119.00, foto:"img/P05.jpg", vendida:false},
-  {cod:"PL1644", item:"6375071", tipo:"pulseiras", nome:"Pulseira olho grego cravejado | dourado", preco:99.00, foto:"img/PL1644-2.jpg", fotos:["img/PL1644-2.jpg","img/PL1644.jpg"], vendida:false},
-  {cod:"PL1523", item:"6352147", tipo:"pulseiras", nome:"Pulseira zircônia colorida | dourado", preco:69.00, foto:"img/PL1523.jpg", vendida:true, obs:"Faz conjunto com o colar CL2000 (zircônia colorida). Juntos: R$ 198,00."},
+  {cod:"CL2078", item:"6371097", tipo:"colares", nome:"Colar trevo entorno cravejado | dourado", preco:99.00, foto:"img/CL2078.jpg", vendida:true},
 ];
 /* ====================================== */
 

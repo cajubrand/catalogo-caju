@@ -37,9 +37,9 @@ Os dados ficam no topo do `<script>` do `index.html`:
 
 ## Planilha de controle
 
-Planilha Google **"Controle de Vendas - Brechó Caju"**, aba **Semijoias**. É a fonte de verdade de preço, metal e código.
+Planilha Google **"Controle de Vendas - Brechó Caju"**, uma aba por coleção: **Semijoias Dezembro**, **Semijoias Novembro** etc. A aba do mês atual é a fonte de verdade de preço, metal e código.
 
-- Colunas: Origem, Item, Tipo, **Metal** (O = ouro → dourado; R = ródio → prateado; P = Prata 925), **Modelo** (referência VERI, ex. br5788), Descrição, **Valor**, **Status** (Disponível, Reservado, Vendido, Devolvido), Data da venda, Valor vendido, Forma de pagamento, 20% do valor vendido, Cliente, Observações.
+- Colunas: Origem, Item, Tipo, **Metal** (O = ouro → dourado; R = ródio → prateado; P = Prata 925), **Modelo** (referência VERI, ex. br5788), Descrição, **Valor**, **Status** (Disponível, Reservado, Vendido, Devolvido), Data da venda, Valor vendido, Forma de pagamento, Lucro (R$), Cliente, Observações.
 - Não colocar link, ID da planilha nem dados de clientes neste repositório (ele é público).
 
 ## Como fazer cada coisa
@@ -63,6 +63,7 @@ Planilha Google **"Controle de Vendas - Brechó Caju"**, aba **Semijoias**. É a
 1. Antes de apagar, passar para a Jú a lista do que **não** vendeu (para devolução e acerto com a VERI).
 2. Remover todas as peças antigas de `PECAS` e as fotos de `img/` (manter `logo-caju.png` e `favicon.png`).
 3. Atualizar `MES` e cadastrar as peças novas.
+4. Planilha: duplicar a aba do mês anterior como "Semijoias <Mês>", limpar os dados e manter as fórmulas. Peça que passa de um mês para o outro fica "Disponível" no mês anterior com a observação "Passou para a coleção de <mês>" e entra na aba nova; se vender no mês novo, a venda conta no mês novo.
 
 ## Identidade visual
 
